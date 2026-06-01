@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=Inter:wght@400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #0f0f0e;
+  --ink2: #4a4a46;
+  --ink3: #9a9a94;
+  --paper: #fafaf8;
+  --card: #ffffff;
+  --border: rgba(0,0,0,0.08);
+  --border2: rgba(0,0,0,0.14);
+  --accent: #1a6b3a;
+  --accent-lt: #e8f5ed;
+  --accent-md: #a8d5b8;
+  --amber: #b05a10;
+  --amber-lt: #fdf4e7;
+  --green-bright: #4ade80;
+  --r: 10px;
+  --r-lg: 14px;
+  --r-xl: 18px;
+  --font-display: 'Syne', sans-serif;
+  --font: 'Inter', sans-serif;
+}
+
+html, body {
+  font-family: var(--font);
+  background: #e8e6e0;
+  color: var(--ink);
+  height: 100%;
+  min-height: 100svh;
+}
+
+#__next { height: 100%; }
+button { cursor: pointer; font-family: var(--font); }
+input, select, textarea { font-family: var(--font); }
+a { text-decoration: none; color: inherit; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.15); border-radius: 4px; }
